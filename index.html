@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>WeddingHub</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>💍 WeddingHub</h1>
+
+<div id="userDisplay"></div>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Plan Your Dream Wedding</h2>
+
+<p>Book Photographers, Mehndi Artists, Makeup Artists & DJ</p>
+
+</section>
+
+
+<section class="services">
+
+<h2>Wedding Services</h2>
+
+<div class="cards">
+
+<div class="card" onclick="showSection('photo')">
+
+<h3>📷 Photographer</h3>
+
+</div>
+
+<div class="card" onclick="showSection('mehndi')">
+
+<h3>🌿 Mehndi Artist</h3>
+
+</div>
+
+<div class="card" onclick="showSection('makeup')">
+
+<h3>💄 Makeup Artist</h3>
+
+</div>
+
+<div class="card" onclick="showSection('dj')">
+
+<h3>🎵 DJ & Band</h3>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Photographer -->
+
+<div id="photo" class="details">
+
+<h2>Photographers in Indore</h2>
+
+<div class="vendor">
+
+<h3>Joseph King Photography</h3>
+
+<a href="tel:7415370403">📞 Call</a>
+
+<a href="https://wa.me/917415370403">💬 WhatsApp</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+<div class="vendor">
+
+<h3>Akshit Photography</h3>
+
+<a href="tel:8989011011">📞 Call</a>
+
+<a href="https://wa.me/918989011011">💬 WhatsApp</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Mehndi -->
+
+<div id="mehndi" class="details">
+
+<h2>Mehndi Artists</h2>
+
+<div class="vendor">
+
+<h3>Pooja Mehndi Artist</h3>
+
+<a href="tel:9827005511">📞 Call</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+<div class="vendor">
+
+<h3>Rani Mehndi Art</h3>
+
+<a href="tel:9754558842">📞 Call</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Makeup -->
+
+<div id="makeup" class="details">
+
+<h2>Makeup Artists</h2>
+
+<div class="vendor">
+
+<h3>Makeup by Shreya</h3>
+
+<a href="tel:9826001122">📞 Call</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+</div>
+
+
+
+<!-- DJ -->
+
+<div id="dj" class="details">
+
+<h2>DJ & Band</h2>
+
+<div class="vendor">
+
+<h3>DJ Sumit</h3>
+
+<a href="tel:9893022111">📞 Call</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+<div class="vendor">
+
+<h3>Royal Band</h3>
+
+<a href="tel:9826044488">📞 Call</a>
+
+<button onclick="bookVendor()">Book</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Vendor Registration -->
+
+<section class="register">
+
+<h2>Register as Vendor</h2>
+
+<input type="text" id="vendorName" placeholder="Vendor Name">
+
+<input type="text" id="vendorPhone" placeholder="Phone Number">
+
+<select id="vendorType">
+
+<option>Photographer</option>
+<option>Mehndi Artist</option>
+<option>Makeup Artist</option>
+<option>DJ</option>
+
+</select>
+
+<button onclick="registerVendor()">Register</button>
+
+</section>
+
+
+
+<!-- Wedding Shopping -->
+
+<section class="shopping">
+
+<h2>Wedding Shopping</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<a href="https://www.amazon.in" target="_blank">Amazon</a>
+
+</div>
+
+<div class="card">
+
+<a href="https://www.flipkart.com" target="_blank">Flipkart</a>
+
+</div>
+
+<div class="card">
+
+<a href="https://www.meesho.com" target="_blank">Meesho</a>
+
+</div>
+
+<div class="card">
+
+<a href="https://www.myntra.com" target="_blank">Myntra</a>
+
+</div>
+
+<div class="card">
+
+<a href="https://www.shopsy.in" target="_blank">Shopsy</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
